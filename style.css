@@ -1,0 +1,162 @@
+#project,
+#about,
+#services,
+#hero {
+  scroll-margin-top: 50px;
+}
+
+section:not(:first-of-type) {
+  text-align: center;
+}
+
+.navbar .navbar-brand {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.navbar-nav .nav-link {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.navbar a.btn {
+  border: 1px solid black;
+  box-shadow: 4px 4px black;
+}
+
+.hero .container-lg .row .col-md-6 p.name {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 32px;
+}
+
+.hero .container-lg .row .col-md-6 p.bio {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+}
+
+section.hero {
+  background-color: #efefef;
+  padding-top: 78px;
+}
+
+section.hero a.btn {
+  border: 1px solid black;
+  box-shadow: 4px 4px black;
+}
+
+@media screen and (max-width: 576px) {
+  section.hero {
+    text-align: center;
+  }
+  section.hero .name {
+    text-align: center;
+  }
+  section.hero .bio {
+    text-align: justify;
+  }
+  section.hero img {
+    margin-top: 15px;
+    width: 70%;
+  }
+}
+
+section.services p.title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  text-align: center;
+}
+
+section.services h5,
+p {
+  font-family: "Poppins", sans-serif;
+}
+
+section.services i {
+  font-size: 2rem;
+  margin: 1rem auto 0;
+  border: 2px solid black;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+section.services .card {
+  border: 2px solid black;
+  box-shadow: 4px 4px black;
+  max-width: 22rem;
+  margin-inline: auto;
+}
+
+section.about {
+  background-color: #efefef;
+}
+
+section.about .container {
+  width: 60%;
+}
+
+section.about p.title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  text-align: center;
+}
+
+section.about p {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+section.project p.title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+section.project .card {
+  border: 2px solid black;
+  box-shadow: 4px 4px black;
+  max-width: 17rem;
+  margin-inline: auto;
+}
+
+section.testimonial {
+  background-color: #efefef;
+}
+
+section.testimonial p {
+  max-width: 70%;
+  margin-inline: auto;
+}
+section.testimonial p.title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+section.contact p.title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+section.contact a {
+  color: black;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+footer p {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+}
